@@ -10,9 +10,9 @@ import android.widget.TextView;
 
 import com.zyt.HttpUtil.Bean.MYCHBean;
 import com.zyt.R;
+import com.zyt.util.ToastUtils;
 
 import java.io.Serializable;
-import java.math.BigDecimal;
 import java.text.DecimalFormat;
 import java.util.ArrayList;
 
@@ -20,7 +20,7 @@ import butterknife.ButterKnife;
 import butterknife.InjectView;
 import butterknife.OnClick;
 
-public class DKJSResult extends AppCompatActivity {
+public class DKJSResultActivity extends AppCompatActivity {
 
     @InjectView(R.id.naviTitle)
     TextView naviTitle;
@@ -187,9 +187,14 @@ public class DKJSResult extends AppCompatActivity {
                 break;
             case R.id.myhkDEBJ:
                 Intent i = new Intent();
-                i.setClass(DKJSResult.this,DEBJResultList.class);
+                i.setClass(DKJSResultActivity.this,DEBJResultListActivity.class);
                 i.putExtra("myhkData",(Serializable) resultList);
-                startActivity(i);
+                try {
+                    startActivity(i);
+
+                }catch (Exception e){
+                    ToastUtils.showShort(DKJSResultActivity.this,"贷款年限过长");
+                }
                 break;
         }
     }

@@ -21,7 +21,7 @@ import butterknife.ButterKnife;
 import butterknife.InjectView;
 import butterknife.OnClick;
 
-public class DEBJResultList extends AppCompatActivity {
+public class DEBJResultListActivity extends AppCompatActivity {
 
     @InjectView(R.id.detailList)
     RecyclerView detailList;
@@ -74,9 +74,9 @@ public class DEBJResultList extends AppCompatActivity {
         @Override
         public RecyclerView.ViewHolder onCreateViewHolder(ViewGroup parent, int viewType) {
             if (viewType==0){
-                return new ResultHeaderHolder(LayoutInflater.from(DEBJResultList.this).inflate(R.layout.debj_header_layout,parent,false));
+                return new ResultHeaderHolder(LayoutInflater.from(DEBJResultListActivity.this).inflate(R.layout.debj_header_layout,parent,false));
             }else {
-                return new ResultHolder(LayoutInflater.from(DEBJResultList.this).inflate(R.layout.debj_layout,parent,false));
+                return new ResultHolder(LayoutInflater.from(DEBJResultListActivity.this).inflate(R.layout.debj_layout,parent,false));
             }
         }
 
