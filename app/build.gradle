@@ -6,7 +6,7 @@ android {
         config {
             keyAlias 'YOUR_KEY_ALIAS'
             keyPassword 'YOUR_KEY_PASSWORD'
-            storeFile file('ZYT.jks')
+            storeFile file('../ZYT.jks')
             storePassword 'YOUR_STORE_PASSWORD'
         }
     }
