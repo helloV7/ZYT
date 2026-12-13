@@ -23,6 +23,7 @@ import okhttp3.OkHttpClient;
  */
 public class App extends Application {
     private static App mInstance = null;
+    // NOTE: AppSecret must not be shipped in client apps; handle OAuth token exchange on backend
     public static String weiXin_AppId = "YOUR_WEIXIN_APP_ID";
     public static String weiXin_AppSecret = "YOUR_WEIXIN_APP_SECRET";
     public BMapManager bMapManager = null;
